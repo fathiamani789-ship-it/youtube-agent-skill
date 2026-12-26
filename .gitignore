@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# style sample videos (generated; see tools/style_samples/README.md)
+tools/style_samples/out/
+tools/style_samples/src/
+tools/style_samples/fonts/
